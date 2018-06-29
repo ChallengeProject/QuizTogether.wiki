@@ -14,7 +14,6 @@
 {
   "name" : string
 }
-className : UserLoginReq
 ```
 ### Response
 ```
@@ -26,7 +25,6 @@ className : UserLoginReq
   "name" : string
    }
 }
-className : UserRes
 ```
 ### errorCode
 ```
