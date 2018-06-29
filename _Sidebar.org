@@ -1,3 +1,3 @@
 * 회의
-[[https://github.com/ChallengeProject/QuizTogether/wiki/_Sidebar/_edit][User]]
+[[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Boradcast-getBroadcastList][getBroadcastList]]
 * API
