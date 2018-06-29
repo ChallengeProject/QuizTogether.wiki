@@ -1,0 +1,35 @@
+## openWinners
+### RequestMethod
+`Post`
+### URL
+`/firebase/openWinners`
+### Param
+```
+```
+### Header
+```
+```
+### Request
+```
+{
+    "broadcastId": long
+    "userId" : long
+}
+```
+### Response
+```
+{
+  "code": "200",
+  "message": "string",
+  "data": {
+    }
+  
+}
+```
+### errorCode
+```
+
+```
+
+### Description
+출제자가 우승자 공개
