@@ -21,7 +21,7 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "isPublic" : boolean
+       "isPublic" : int
 }
 ```
 ### Response
