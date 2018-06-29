@@ -13,6 +13,13 @@
 #+BEGIN_QUOTE
 USER
 #+END_QUOTE
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-deleteUser][deleteUser]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-findUserByName][findUserByName]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-getUserProfile][getUserProfile]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-login][login]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-logout][logout]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-signup][signup]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-updateUserProfile][updateUserProfile]]
 
 #+BEGIN_QUOTE
 Broadcast
