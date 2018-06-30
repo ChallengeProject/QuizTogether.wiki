@@ -13,7 +13,7 @@
 ```
 {
   "name" : string
-  "uuid" : string
+  "pushToken" : string
 }
 ```
 
@@ -23,6 +23,7 @@
   "code" : 200
   "message": string
   "data" : {
+    "uuid" : string
    }
 }
 ```
