@@ -13,9 +13,6 @@
 ### Request
 ```
 {
-  "code": "200",
-  "message": "string",
-  "data": {
      QuestionList : [
       {
       "answer_no": int,
@@ -23,9 +20,9 @@
       "category": int
       }
      ],
-     "broadcastId" : long
-     "userId" : long
-  }
+     "broadcastId" : string
+     "userId" : string
+ 
 }
 
 ```
