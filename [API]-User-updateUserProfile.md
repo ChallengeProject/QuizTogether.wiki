@@ -5,7 +5,7 @@
 `/user/updateUserProfile`
 ### Param
 ```
-userId : long
+userId : string
 profileImage : multipartFile
 ```
 ### Header
@@ -24,12 +24,12 @@ ContentType : multipart
   "code" : 200
   "message": string
   "data" : {
-   "userId" : long
+   "userId" : string
   "name" : string
   "profilePath" : string
   "money" : long
   "broadcastBeforeStarting": {
-       "broadcastId" : long
+       "broadcastId" : string
        "scheduledTime" : long
      }
    }
