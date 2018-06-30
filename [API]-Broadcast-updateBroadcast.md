@@ -57,3 +57,27 @@
 ```
 
 ```
+
+### tmp
+```
+{
+       "broadcastId" : string
+       "userId" : string
+       "title" : string
+       "description" : string
+       "scheduledTime" : long
+       "giftType" : int
+       "prize" : long
+       "giftDescription" : string
+       "winnerMessage" : string
+       "QuestionList" : [
+       {
+         "answer_no": int,
+         "questionTitle : string
+         "options": [{option: string}, {option:string}]
+         "category": int
+       }
+     ]
+}
+
+```
