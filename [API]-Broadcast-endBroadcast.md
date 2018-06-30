@@ -13,10 +13,10 @@
 ### Request
 ```
 {
-       "broadcastId" : long
-       "userId" : long
-       "streamId" : long
-       "chatId" : long
+       "broadcastId" : string
+       "userId" : string
+       "streamId" : string
+       "chatId" : string
 }
 ```
 ### Response
