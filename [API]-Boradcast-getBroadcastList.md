@@ -26,9 +26,10 @@
        "broadcastId" : long
        "title" : string
        "scheduledTime" : long
-       "giftType" : string or int
+       "giftType" : int
        "prize" : long
        "giftDescription" : string
+       "broadcastStatus" : int
        "userRes" : {
           "userId" : long
           "name" : string
@@ -38,10 +39,10 @@
        "broadcastId" : long
        "title" : string
        "scheduledTime" : long
-       "giftType" : string or int
+       "giftType" : int
        "prize" : long
        "giftDescription" : string
-       "broadcastStatus" : string or int
+       "broadcastStatus" : int
        "userRes" : {
           "userId" : long
           "name" : string
