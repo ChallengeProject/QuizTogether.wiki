@@ -13,15 +13,16 @@
 ### Request
 ```
 {
-       "userId" : long
+       "userId" : string
        "title": string
        "description" : string
        "scheduledTime" : long
-       "giftType" : string or int
+       "giftType" : int
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "isPublic" : int
+       "broadcastType" : int // 서바이벌, 정해진 문제
+       "isPublic" : int // 공개, 비공개
 }
 ```
 ### Response
