@@ -41,4 +41,5 @@
 "questionStatistics" :[
   "answerNoSum" : int
 ]
+"pushType" : int
 }
