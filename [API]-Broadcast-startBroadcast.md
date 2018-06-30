@@ -13,8 +13,8 @@
 ### Request
 ```
 {
-       "broadcastId" : long
-       "userId" : long
+       "broadcastId" : string
+       "userId" : string
        "scheduledTime" : long
        "streamingUrl" : string
 }
@@ -25,15 +25,10 @@
   "code" : 200
   "message": string
   "data" : {
-      "broadcastId" : long
-      "chatUrl" : string
-      "chatId" : long
-      "streamId" : long
-      "streamingUrl" : string
-      "userRes" : {
-        "userId" : long
-        "name" : string" 
-       }
+      "chatUrl" : string // 아직 사용안함
+      "chatId" : string // 아직 사용안함
+      "streamId" : string // 아직 사용안함
+      "streamingUrl" : string //아직 사용안함
   }
 }
 ```
