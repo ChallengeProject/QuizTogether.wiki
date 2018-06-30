@@ -5,8 +5,8 @@
 `/broadcast/getBroadcastInfo`
 ### Param
 ```
-broadcastId : long
-userId : long
+broadcastId : string
+userId : string
 ```
 ### Header
 ```
@@ -23,12 +23,12 @@ userId : long
 {
   "code" : 200
   "message": string
-  "data" : {
-    "question" : string
-    "step" : int
-    "answerNo" : int
-    "broadcastStatus" : int
-    "playUserStatus" : int
+  "data" : { 
+    "question" : string // OPEN_QUESTION이면 값이 있고
+    "step" : int        // OPEN_QUESTION이면 값이 있고
+    "answerNo" : int    // OPEN_ANSWER이면 값이 있고
+    "broadcastStatus" : int 
+    "playUserStatus" : int // PLAY, LOSER, VIEWER
   }
 }
 
@@ -36,4 +36,12 @@ userId : long
 ### errorCode
 ```
 
+```
+
+### enum
+```
+playUserStatus
+PLAY 100
+LOSER 200
+VIEWER 300
 ```
