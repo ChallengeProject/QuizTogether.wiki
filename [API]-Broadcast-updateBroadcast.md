@@ -70,9 +70,9 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "QuestionList" : [
+       "questionList" : [
        {
-         "answer_no": int,
+         "answerNo": int,
          "questionTitle : string
          "options": [{option: string}, {option:string}]
          "category": int
