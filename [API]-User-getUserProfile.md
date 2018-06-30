@@ -22,12 +22,12 @@ userId : string
   "code" : 200
   "message": string
   "data" : {
-   "userId" : long
+   "userId" : string
   "name" : string
   "profilePath" : string
   "money" : long
   "broadcastBeforeStarting": {
-       "broadcastId" : long
+       "broadcastId" : string
        "scheduledTime" : long
      }
    }
