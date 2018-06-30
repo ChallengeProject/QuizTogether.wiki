@@ -21,7 +21,7 @@
   "code" : 200
   "message": string
   "data" : {
-   "userId" : long
+   "userId" : string
   "name" : string
    }
 }
