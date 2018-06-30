@@ -5,7 +5,6 @@
 `/user/deleteUserById`
 ### Param
 ```
-userId : long
 ```
 
 ### Header
@@ -14,6 +13,7 @@ userId : long
 ### Request
 ```
 {
+   "userId" : string
 }
 ```
 ### Response
