@@ -5,7 +5,6 @@
 `/broadcast/updateBroadcast`
 ### Param
 ```
-broadcastId : long
 ```
 ### Header
 ```
@@ -14,15 +13,22 @@ broadcastId : long
 ### Request
 ```
 {
-       "userId" : long
+       "broadcastId" : string
+       "userId" : string
        "title" : string
        "description" : string
        "scheduledTime" : long
-       "giftType" : string or int
+       "giftType" : int
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "isPublic": boolean
+       "QuestionList" : [
+       {
+         "answer_no": int,
+         "question": string { "title": string, options :[ {option: string}, {option:string}] }
+         "category": int
+       }
+     ]
 }
 
 ```
@@ -33,18 +39,17 @@ broadcastId : long
   "message": string
   "data" : {
       {
-       "broadcastId" : long
-       "userId" : long
+       "broadcastId" : string
+       "userId" : string
        "title" : string
-       "broadcastStatus" : string or long
+       "broadcastStatus" : int
        "description" : string
        "scheduledTime" : long
-       "giftType" : string or int
+       "giftType" : int
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "isPublic" : boolean
-       "quizQuiestionCount" : int -> DB full scan 할 만큼 꼭 필요한 데이터인가? 방송 등록할때 quizMax를 넣는건 어떤지?
+       "quizQuiestionCount" : int 
   }
 }
 ```
