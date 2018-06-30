@@ -1,6 +1,6 @@
 ## sendChatMessage
 ### RequestMethod
-`Post`
+`POST`
 ### URL
 `/firebase/sendChatMessage`
 ### Param
@@ -12,11 +12,9 @@
 ### Request
 ```
 {
-  
    "userId" : long
    "broadcastId" : long
    "message" : string 
-  
 }
 ```
 ### Response
@@ -24,8 +22,8 @@
 {
   "code": "200",
   "message": "string",
- "data": {
-   }
+  "data": {
+  }
 }
 ```
 ### errorCode
@@ -34,3 +32,10 @@
 ```
 
 ### Description
+```
+{
+ "message": string
+ "userName" : string
+ "pushType" : int
+}
+```
