@@ -22,7 +22,7 @@
   "code": "200",
   "message": "string",
   "data": {
-    }
+  }
   
 }
 ```
@@ -33,7 +33,10 @@
 
 ### Description
 출제자가 우승자 공개
+```
 {
  "winnerMessage" : string
  "prize" : string
+ "pushType" : string
 }
+```
