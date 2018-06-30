@@ -15,6 +15,7 @@
     "step" : int
     "userId": string
     "broadcastId": string
+    "answerNo" : int
 }
 ```
 ### Response
