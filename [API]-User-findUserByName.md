@@ -5,6 +5,7 @@
 `/user/findUserByName`
 ### Param
 ```
+name : string
 ```
 ### Header
 ```
