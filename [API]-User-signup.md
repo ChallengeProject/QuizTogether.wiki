@@ -23,7 +23,7 @@
   "code" : 200
   "message": string
   "data" : {
-    "uuid" : string
+    "userId" : string
    }
 }
 ```
