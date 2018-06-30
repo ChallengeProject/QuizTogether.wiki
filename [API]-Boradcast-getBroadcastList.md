@@ -56,3 +56,15 @@
 ```
 
 ```
+
+### enum
+```
+broadcastStatus
+CREATED 100
+WAITING 200
+OPEN_QUESTION 300
+OPEN_ANSWER 400
+OPEN_WINNER 500
+COMPLETED 600
+
+```
