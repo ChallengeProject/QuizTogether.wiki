@@ -29,6 +29,7 @@ userId : string
     "answerNo" : int    // OPEN_ANSWER이면 값이 있고
     "broadcastStatus" : int 
     "playUserStatus" : int // PLAY, LOSER, VIEWER
+    "viewerCount" : int
   }
 }
 
