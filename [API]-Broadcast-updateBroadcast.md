@@ -49,8 +49,8 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "quizQuiestionCount" : int 
-  }
+       "quiestionCount" : int 
+  
 }
 ```
 ### errorCode
@@ -74,7 +74,7 @@
        {
          "answerNo": int,
          "questionTitle : string
-         "options": [{option: string}, {option:string}]
+         "options": [string, string]
          "category": int
        }
      ]
