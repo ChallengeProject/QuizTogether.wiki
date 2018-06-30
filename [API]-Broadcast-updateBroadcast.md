@@ -37,19 +37,8 @@
 {
   "code" : 200
   "message": string
-  "data" : {
-      {
-       "broadcastId" : string
-       "userId" : string
-       "title" : string
-       "broadcastStatus" : int
-       "description" : string
-       "scheduledTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "winnerMessage" : string
-       "quiestionCount" : int 
+  "data" : { 
+  }
   
 }
 ```
