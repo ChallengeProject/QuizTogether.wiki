@@ -34,7 +34,9 @@
 
 ### Description
 출제자가 문제 공개
+```
 {
 "question" : string , 
 "step" : int
 }
+```
