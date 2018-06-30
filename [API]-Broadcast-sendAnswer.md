@@ -1,8 +1,8 @@
 ## sendAnswer
 ### RequestMethod
-`Post`
+`POST`
 ### URL
-`/firebase/openQuestion`
+`/broadcast/sendAnswer`
 ### Param
 ```
 ```
@@ -12,9 +12,9 @@
 ### Request
 ```
 {
-    "step" : long
-    "userId": long
-    "broadcastId": long
+    "step" : int
+    "userId": string
+    "broadcastId": string
 }
 ```
 ### Response
