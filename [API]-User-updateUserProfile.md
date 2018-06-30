@@ -24,14 +24,6 @@ ContentType : multipart
   "code" : 200
   "message": string
   "data" : {
-   "userId" : string
-  "name" : string
-  "profilePath" : string
-  "money" : long
-  "broadcastBeforeStarting": {
-       "broadcastId" : string
-       "scheduledTime" : long
-     }
    }
 }
 ```
