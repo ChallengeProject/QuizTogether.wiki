@@ -22,10 +22,11 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "QuestionList" : [
+       "questionList" : [
        {
-         "answer_no": int,
-         "question": string { "title": string, options :[ {option: string}, {option:string}] }
+         "answerNo": int,
+         "questionTitle : string
+         "options": [string, string]
          "category": int
        }
      ]
@@ -46,27 +47,4 @@
 ```
 
 ```
-
-### tmp
-```
-{
-       "broadcastId" : string
-       "userId" : string
-       "title" : string
-       "description" : string
-       "scheduledTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "winnerMessage" : string
-       "questionList" : [
-       {
-         "answerNo": int,
-         "questionTitle : string
-         "options": [string, string]
-         "category": int
-       }
-     ]
-}
-
-```
+ 
