@@ -36,7 +36,8 @@
 출제자가 문제 공개
 ```
 {
-"question" : string , 
+"question" : string
 "step" : int
+"pushType" : int
 }
 ```
