@@ -1,8 +1,8 @@
-## deleteUser
+## deleteUserById
 ### RequestMethod
-`GET`
+`POST`
 ### URL
-`/user/deleteUser`
+`/user/deleteUserById`
 ### Param
 ```
 userId : long
