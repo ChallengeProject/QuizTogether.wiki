@@ -13,8 +13,8 @@
 ```
 {
       "step": int,
-      "broadcastId" : long
-      "userId" : long
+      "broadcastId" : string
+      "userId" : string
 }
 ```
 ### Response
@@ -34,3 +34,7 @@
 
 ### Description
 출제자가 문제 공개
+{
+"question" : string , 
+"step" : int
+}
