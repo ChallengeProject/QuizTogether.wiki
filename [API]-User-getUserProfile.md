@@ -5,7 +5,7 @@
 `/user/getUserProfile`
 ### Param
 ```
-userId : long
+userId : string
 ```
 ### Header
 ```
