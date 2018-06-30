@@ -34,6 +34,7 @@
 
 ### Description
 출제자가 정답 공개
+```
 {
 "question": string { "title" : string, "options" : [ {"option" :string}, {"option" :string}] }
 "answerNo" : int
@@ -43,3 +44,4 @@
 ]
 "pushType" : int
 }
+```
