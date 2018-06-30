@@ -21,8 +21,6 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "broadcastType" : int // 서바이벌, 정해진 문제
-       "isPublic" : int // 공개, 비공개
 }
 ```
 ### Response
