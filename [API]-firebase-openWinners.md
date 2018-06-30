@@ -12,8 +12,8 @@
 ### Request
 ```
 {
-    "broadcastId": long
-    "userId" : long
+    "broadcastId": string
+    "userId" : string
 }
 ```
 ### Response
@@ -33,3 +33,7 @@
 
 ### Description
 출제자가 우승자 공개
+{
+ "winnerMessage" : string
+ "prize" : string
+}
