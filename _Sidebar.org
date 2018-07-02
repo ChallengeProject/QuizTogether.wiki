@@ -2,10 +2,11 @@
 회의
 #+END_QUOTE
 
-+ [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.20-%ED%9A%8C%EC%9D%98][2018.06.20 회의]]*
++ [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.20-%ED%9A%8C%EC%9D%98][2018.06.20 회의]]
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.22-%ED%9A%8C%EC%9D%98][2018.06.22 회의]]
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.24-%ED%9A%8C%EC%9D%98][2018.06.24 회의]]
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.29-%ED%9A%8C%EC%9D%98-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C][2018.06.29 회의 안드로이드]]
+
 
 
 
