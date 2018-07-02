@@ -2,9 +2,11 @@
 ### RequestMethod
 `GET`
 ### URL
-`/broadcast/getBroadcastList`
+`/broadcast/selectPagingBroadcastList`
 ### Param
 ```
+next : long // 다음 가져와야할 broadcastId 초기 0 그뒤엔 [length-1].id
+limit : int // 한번에 읽어올 size
 ```
 ### Header
 ```
