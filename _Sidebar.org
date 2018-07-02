@@ -26,7 +26,7 @@ Broadcast
 #+END_QUOTE
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-updateBroadcast][updateBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-sendAnswer][sendAnswer]]
-- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Boradcast-getBroadcastList][getBroadcastList]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Boradcast-getPagingUserListById][getPagingUserListById]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-createBroadcast][createBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-endBroadcast][endBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-getBroadcastById][getBroadcastById]]
