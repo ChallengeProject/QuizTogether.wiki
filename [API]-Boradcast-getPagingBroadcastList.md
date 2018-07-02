@@ -25,7 +25,7 @@ limit : int // 한번에 읽어올 size
   "data" : {
     [
       {
-       "broadcastId" : long
+       "broadcastId" : string
        "title" : string
        "scheduledTime" : long
        "giftType" : int
@@ -33,12 +33,12 @@ limit : int // 한번에 읽어올 size
        "giftDescription" : string
        "broadcastStatus" : int
        "userRes" : {
-          "userId" : long
+          "userId" : string
           "name" : string
         }
       },
       {
-       "broadcastId" : long
+       "broadcastId" : string
        "title" : string
        "scheduledTime" : long
        "giftType" : int
@@ -46,7 +46,7 @@ limit : int // 한번에 읽어올 size
        "giftDescription" : string
        "broadcastStatus" : int
        "userRes" : {
-          "userId" : long
+          "userId" : string
           "name" : string
         }
       },
