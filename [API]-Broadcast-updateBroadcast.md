@@ -24,6 +24,7 @@
        "winnerMessage" : string
        "questionList" : [
        {
+         "questionId" : string,
          "answerNo": int,
          "questionTitle : string
          "options": [string, string]
