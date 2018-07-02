@@ -31,6 +31,7 @@ broadcastId : string
        "winnerMessage" : string
        "QuestionList" : [
        {
+         "questionId": string
          "answer_no": int,
          "question": string
          "category": int
@@ -38,7 +39,6 @@ broadcastId : string
      ]
     }
 }
-className : BroadcastForUpdateRes
 ```
 ### errorCode
 ```
