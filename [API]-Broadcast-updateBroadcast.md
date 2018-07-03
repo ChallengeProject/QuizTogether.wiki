@@ -26,12 +26,13 @@
        {
          "questionId" : string,
          "answerNo": int,
-         "question" : string "{ title : string, options : [ string, string, string ] }"
+         "question" : string,
          "category": int
        }
      ]
 }
 
+question : string -> "{ title : string, options : [ string, string, string ] }"
 ```
 ### Response
 ```
