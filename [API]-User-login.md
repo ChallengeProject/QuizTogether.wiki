@@ -12,7 +12,7 @@
 ### Request
 ```
 {
-  "name" : string
+  "userId" : string
 }
 ```
 ### Response
@@ -22,7 +22,7 @@
   "message": string
   "data" : {
    "userId" : string
-  "name" : string
+   "name" : string
    }
 }
 ```
