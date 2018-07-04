@@ -29,11 +29,11 @@ broadcastId : string
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "QuestionList" : [
+       "questionList" : [
        {
          "questionId": string
-         "answer_no": int,
-         "question": string
+         "answerNo": int,
+         "questionProp": string
          "category": int
        }
      ]
