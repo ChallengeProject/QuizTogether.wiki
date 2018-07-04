@@ -26,7 +26,7 @@
        {
          "questionId" : string,
          "answerNo": int,
-         "question" : string,
+         "questionProp" : string,
          "category": int
        }
      ]
