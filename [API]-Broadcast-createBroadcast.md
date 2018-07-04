@@ -25,6 +25,7 @@
        "questionList" : [
        {
          "answerNo": int,
+         "step": int
          "questionProp": string { "title": string, options :[ string, string, string] }
          "category": int
        }
