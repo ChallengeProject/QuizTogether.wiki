@@ -32,7 +32,7 @@ broadcastId : string
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "quizQuiestionCount" : int
+       "quiestionCount" : int
   }
 }
 ```
