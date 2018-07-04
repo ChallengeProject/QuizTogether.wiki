@@ -25,6 +25,7 @@
        {
          "questionId" : string,
          "answerNo": int,
+         "step": int,
          "questionProp" : string,
          "category": int
        }
