@@ -24,6 +24,7 @@
   "message": string
   "data" : {
     "userId" : string
+    "name" : string
    }
 }
 ```
