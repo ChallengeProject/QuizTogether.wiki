@@ -22,10 +22,10 @@
        "prize" : long
        "giftDescription" : string
        "winnerMessage" : string
-       "QuestionList" : [
+       "questionList" : [
        {
-         "answer_no": int,
-         "question": string { "title": string, options :[ {option: string}, {option:string}] }
+         "answerNo": int,
+         "questionProp": string { "title": string, options :[ string, string, string] }
          "category": int
        }
      ]
