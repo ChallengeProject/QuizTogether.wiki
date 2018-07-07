@@ -7,7 +7,7 @@
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.24-%ED%9A%8C%EC%9D%98][2018.06.24 회의]]
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.06.29-%ED%9A%8C%EC%9D%98-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C][2018.06.29 회의 안드로이드]]
 + [[https://github.com/ChallengeProject/QuizTogether/wiki/2018.07.02-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%BB%A8%EC%85%89,-UI-UX-%ED%9A%8C%EC%9D%98][2018.07.02]]
-
+[[https://github.com/ChallengeProject/QuizTogether/wiki/2018.07.07][2018.07.07]]
 
 
 
