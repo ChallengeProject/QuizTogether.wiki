@@ -41,7 +41,7 @@ broadcastId : string
     }
 }
 
-question : string -> "{ title : string, options : [ string, string, string ] }"
+questionProp: string -> "{ title : string, options : [ string, string, string ] }"
 ```
 ### errorCode
 ```
