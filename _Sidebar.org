@@ -31,7 +31,7 @@ Broadcast
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-sendAnswer][sendAnswer]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Boradcast-getPagingBroadcastList][getPagingBroadcastList]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-createBroadcast][createBroadcast]]
-- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-endBroadcast][endBroadcast(deprecated)]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-endBroadcast][endBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-getBroadcastById][getBroadcastById]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-joinBroadcast][joinBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-startBroadcast][startBroadcast]]
