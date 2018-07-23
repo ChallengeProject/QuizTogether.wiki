@@ -40,7 +40,7 @@ userId : string
     "step" : int        // OPEN_QUESTION이면 값이 있고
     "answerNo" : int    // OPEN_ANSWER이면 값이 있고
     "playUserStatus" : int // PLAY, LOSER, VIEWER
-    "viewerCount" : int
+    "viewerCount" : Long
   }
 }
 
