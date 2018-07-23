@@ -36,7 +36,7 @@
 출제자가 문제 공개
 ```
 {
-"question" : string
+"questionProp" : string // create 이나 forupdate 의 questionProp와 동일
 "step" : int
 "pushType" : int
 }
