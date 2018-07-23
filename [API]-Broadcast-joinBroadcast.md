@@ -1,8 +1,8 @@
-## getBroadcastInfo
+## joinBroadcast
 ### RequestMethod
 `GET`
 ### URL
-`/broadcast/getBroadcastInfo`
+`/broadcast/joinBroadcast`
 ### Param
 ```
 broadcastId : string
