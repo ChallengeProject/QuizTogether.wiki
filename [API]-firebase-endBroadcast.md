@@ -35,6 +35,6 @@
 방송종료
 ```
 {
- "pushType" : END_MESSAGE(70
+ "pushType" : END_MESSAGE(700)
 }
 ```
