@@ -33,3 +33,10 @@
 ```
 
 ```
+### description
+방송종료
+```
+{
+ "pushType" : END_MESSAGE(700)
+}
+```
