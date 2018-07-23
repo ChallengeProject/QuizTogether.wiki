@@ -38,4 +38,8 @@
  "userName" : string
  "pushType" : int
 }
+
+pushType is
+CHAT_MESSAGE 100 
+ADMIN_MESSAGE 200
 ```
