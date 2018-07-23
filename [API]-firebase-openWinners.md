@@ -37,6 +37,9 @@
 {
  "winnerMessage" : string
  "prize" : string
+ "giftDescription" : string
+ "giftType" : GIFTTYPE
  "pushType" : string
+ "userName" : [ string , string ]
 }
 ```
