@@ -39,9 +39,7 @@
 "questionProp": string { "title" : string, "options" : [ string, string, ] }
 "answerNo" : int
 "step": int
-"questionStatistics" :[
-  "answerNoSum" : int
-]
+"questionStatistics" :[ int, int, int ]
 "pushType" : int
 }
 
