@@ -12,8 +12,8 @@
 ### Request
 ```
 {
-   "userId" : long
-   "broadcastId" : long
+   "userId" : string
+   "broadcastId" : string
    "message" : string 
 }
 ```
