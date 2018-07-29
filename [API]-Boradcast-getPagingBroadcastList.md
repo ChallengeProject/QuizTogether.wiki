@@ -32,7 +32,7 @@ limit : int // 한번에 읽어올 size
        "prize" : long
        "giftDescription" : string
        "broadcastStatus" : int
-       "userRes" : {
+       "userView" : {
           "userId" : string
           "name" : string
         }
@@ -45,7 +45,7 @@ limit : int // 한번에 읽어올 size
        "prize" : long
        "giftDescription" : string
        "broadcastStatus" : int
-       "userRes" : {
+       "userView" : {
           "userId" : string
           "name" : string
         }
