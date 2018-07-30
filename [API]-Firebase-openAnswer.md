@@ -39,7 +39,7 @@
 "questionProp": string { "title" : string, "options" : [ string, string, ] }
 "answerNo" : int
 "step": int
-"questionStatistics" :[ int, int, int, int ]
+"questionStatistics" :[ int, int, int, int ] // 무채택자 1번, 2번, 3번 채택자
 "pushType" : int
 }
 
