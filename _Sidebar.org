@@ -37,6 +37,7 @@ Broadcast
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-startBroadcast][startBroadcast]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-getBroadcastForUpdateById][getBroadcastForUpdateById]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-leaveBroadcast][leaveBroadcast]]
+[[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Broadcast-updateBroadcastStatus][updateBroadcastStatus]]
 #+BEGIN_QUOTE
 Firebase
 #+END_QUOTE
