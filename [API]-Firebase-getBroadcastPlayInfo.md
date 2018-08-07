@@ -37,6 +37,6 @@
 {
 "broadcastStatus": String
 "viewerCount": Long
-"pushType" : String
+"pushType" : String // BROADCAST_PLAY_INFO
 }
 ```
