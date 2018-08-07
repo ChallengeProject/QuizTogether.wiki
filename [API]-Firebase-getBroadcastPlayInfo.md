@@ -36,7 +36,7 @@
 ```
 {
 "broadcastStatus": String
-"viewerCount": int
+"viewerCount": Long
 "pushType" : String
 }
 ```
