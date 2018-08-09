@@ -28,6 +28,7 @@ limit : int // 한번에 읽어올 size
        "broadcastId" : string
        "title" : string
        "scheduledTime" : long
+       "remainingStartTime" : long
        "giftType" : int
        "prize" : long
        "giftDescription" : string
@@ -41,6 +42,7 @@ limit : int // 한번에 읽어올 size
        "broadcastId" : string
        "title" : string
        "scheduledTime" : long
+       "remainingStartTime" : long
        "giftType" : int
        "prize" : long
        "giftDescription" : string
