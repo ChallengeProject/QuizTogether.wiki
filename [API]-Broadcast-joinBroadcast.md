@@ -24,16 +24,18 @@ userId : string
   "code" : 200
   "message": string
   "data" : { 
-    "broadcastId" : string
-    "title" : string
-    "broadcastStatus" : string
-    "description" : string
-    "scheduledTime" : long
-    "giftType" : string
-    "prize" : long
-    "giftDescription" : string
-    "winnerMessage" : string
-    "quiestionCount" : int
+    "broadcastView": {
+       "broadcastId" : string
+       "title" : string
+       "broadcastStatus" : string
+       "description" : string
+       "scheduledTime" : long
+       "giftType" : string
+       "prize" : long
+       "giftDescription" : string
+       "winnerMessage" : string
+       "quiestionCount" : int
+    },
     "userInfoView" : {
        "userId": string
        "name": string
