@@ -42,7 +42,8 @@ limit : int // 한번에 읽어올 size
       },
     "currentBroadcastList":{    
       [
-        "broadcastId" : string,
+        {
+          "broadcastId" : string,
           "title" : string,
           "broadcastStatus" : string,
           "description" : string,
@@ -57,8 +58,8 @@ limit : int // 한번에 읽어올 size
              "userId": string
              "name": string
           }
-      },
-      {
+        },
+        {
        "broadcastId" : string,
           "title" : string,
           "broadcastStatus" : string,
@@ -74,7 +75,7 @@ limit : int // 한번에 읽어올 size
              "userId": string
              "name": string
           }
-      },
+        }
      ]
   }
 }
