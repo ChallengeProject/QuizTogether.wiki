@@ -38,7 +38,7 @@ question : string -> "{ title : string, options : [ string, string, string ] }"
 {
   "code" : 200
   "message": string
-  "data" : string
+  "data" : string // broadcastId
   
 }
 ```
