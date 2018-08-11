@@ -35,8 +35,10 @@ limit : int // 한번에 읽어올 size
           "giftDescription" : string,
           "winnerMessage" : string
           "questionCount" : int
-          "userId" : string
-          "name" : string
+          "userInfoView" : {
+             "userId": string
+             "name": string
+          }
       },
     "currentBroadcastList":{    
       [
@@ -51,8 +53,10 @@ limit : int // 한번에 읽어올 size
           "giftDescription" : string,
           "winnerMessage" : string
           "questionCount" : int
-          "userId" : string
-          "name" : string
+          "userInfoView" : {
+             "userId": string
+             "name": string
+          }
       },
       {
        "broadcastId" : string,
@@ -66,8 +70,10 @@ limit : int // 한번에 읽어올 size
           "giftDescription" : string,
           "winnerMessage" : string
           "questionCount" : int
-          "userId" : string
-          "name" : string
+          "userInfoView" : {
+             "userId": string
+             "name": string
+          }
       },
      ]
   }
