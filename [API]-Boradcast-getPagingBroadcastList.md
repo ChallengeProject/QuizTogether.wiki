@@ -30,7 +30,7 @@ limit : int // 한번에 읽어올 size
           "broadcastStatus" : string,
           "description" : string,
           "scheduledTime" : long,
-          "remainingStartTime" : long,
+          "remainingStartSeconds" : long,
           "giftType" : string,
           "prize" : long,
           "giftDescription" : string,
