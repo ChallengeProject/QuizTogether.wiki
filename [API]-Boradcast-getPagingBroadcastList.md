@@ -5,8 +5,9 @@
 `/broadcast/getPagingBroadcastList`
 ### Param
 ```
-next : long // 다음 가져와야할 broadcastId 초기 0 그뒤엔 [length-1].id
+next : string // 다음 가져와야할 broadcastId 초기 0 그뒤엔 [length-1].id
 limit : int // 한번에 읽어올 size
+userId : string
 ```
 ### Header
 ```
