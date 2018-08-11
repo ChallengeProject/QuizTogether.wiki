@@ -25,7 +25,6 @@
        {
          "questionId" : string,
          "answerNo": int,
-         "step": int,
          "questionProp" : string,
          "category": int
        }
@@ -39,8 +38,7 @@ question : string -> "{ title : string, options : [ string, string, string ] }"
 {
   "code" : 200
   "message": string
-  "data" : { 
-  }
+  "data" : string
   
 }
 ```
