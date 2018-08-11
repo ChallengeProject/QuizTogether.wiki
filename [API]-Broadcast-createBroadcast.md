@@ -55,6 +55,7 @@ firebase id 는 >> checktogether
 ```
 {
 "broadcastId": string
+"userId": string
 "title" : string
 "pushType" : NOTICE_MESSAGE 
 }
