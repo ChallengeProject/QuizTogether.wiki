@@ -37,9 +37,8 @@
 {
   "code" : 200
   "message": string
-  "data" : {
-
-  }
+  "data" : string // broadcastId 
+  // 방송 즉시 개설로 인해 broadcastId 추가
 }
 ```
 ### errorCode
