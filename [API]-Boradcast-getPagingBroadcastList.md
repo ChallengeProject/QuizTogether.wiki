@@ -2,7 +2,7 @@
 ### RequestMethod
 `GET`
 ### URL
-`/broadcast/selectPagingBroadcastList`
+`/broadcast/getPagingBroadcastList`
 ### Param
 ```
 next : long // 다음 가져와야할 broadcastId 초기 0 그뒤엔 [length-1].id
