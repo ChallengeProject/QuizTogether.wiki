@@ -24,7 +24,6 @@ limit : int // 한번에 읽어올 size
   "message": string
   "data" : {
     "myBroadcast": {
-       "broadcastView": {
           "broadcastId" : string,
           "title" : string,
           "broadcastStatus" : string,
@@ -38,7 +37,7 @@ limit : int // 한번에 읽어올 size
           "questionCount" : int
           "userId" : string
           "name" : string
-        },
+      },
     "currentBroadcastList":{    
       [
         "broadcastId" : string,
