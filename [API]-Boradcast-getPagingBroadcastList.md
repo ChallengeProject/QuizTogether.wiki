@@ -23,8 +23,22 @@ limit : int // 한번에 읽어올 size
   "code" : 200
   "message": string
   "data" : {
-    [
-      {
+    "myBroadcast": {
+      "broadcastId" : string
+       "title" : string
+       "scheduledTime" : long
+       "remainingStartTime" : long
+       "giftType" : int
+       "prize" : long
+       "giftDescription" : string
+       "broadcastStatus" : int
+       "userView" : {
+          "userId" : string
+          "name" : string
+        }
+     },
+    "currentBroadcastList":{    
+      [
        "broadcastId" : string
        "title" : string
        "scheduledTime" : long
@@ -52,7 +66,7 @@ limit : int // 한번에 읽어올 size
           "name" : string
         }
       },
-    ]
+     ]
   }
 }
 ```
