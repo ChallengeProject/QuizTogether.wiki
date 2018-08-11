@@ -24,17 +24,19 @@ userId : string
   "code" : 200
   "message": string
   "data" : { 
-    "broadcastView": {
-       "broadcastId" : string
-       "title" : string
-       "broadcastStatus" : int
-       "description" : string
-       "scheduledTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "winnerMessage" : string
-       "quiestionCount" : int
+    "broadcastId" : string
+    "title" : string
+    "broadcastStatus" : string
+    "description" : string
+    "scheduledTime" : long
+    "giftType" : string
+    "prize" : long
+    "giftDescription" : string
+    "winnerMessage" : string
+    "quiestionCount" : int
+    "userInfoView" : {
+       "userId": string
+       "name": string
     },
     "question" : string // OPEN_QUESTION이면 값이 있고
     "step" : int        // OPEN_QUESTION이면 값이 있고
