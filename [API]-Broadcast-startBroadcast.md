@@ -29,6 +29,23 @@
       "chatId" : string // 아직 사용안함
       "streamId" : string // 아직 사용안함
       "streamingUrl" : string //아직 사용안함
+      "broadcastView" : {
+          {
+          "broadcastId" : string,
+          "title" : string,
+          "broadcastStatus" : string,
+          "description" : string,
+          "scheduledTime" : long,
+          "giftType" : string,
+          "prize" : long,
+          "giftDescription" : string,
+          "winnerMessage" : string
+          "questionCount" : int
+          "userInfoView" : {
+             "userId": string
+             "name": string
+          }
+      }
   }
 }
 ```
