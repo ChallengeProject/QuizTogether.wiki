@@ -24,47 +24,51 @@ limit : int // 한번에 읽어올 size
   "message": string
   "data" : {
     "myBroadcast": {
-      "broadcastId" : string
-       "title" : string
-       "scheduledTime" : long
-       "remainingStartTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "broadcastStatus" : int
-       "userView" : {
+       "broadcastView": {
+          "broadcastId" : string,
+          "title" : string,
+          "broadcastStatus" : string,
+          "description" : string,
+          "scheduledTime" : long,
+          "remainingStartTime" : long,
+          "giftType" : string,
+          "prize" : long,
+          "giftDescription" : string,
+          "winnerMessage" : string
+          "questionCount" : int
           "userId" : string
           "name" : string
-        }
-     },
+        },
     "currentBroadcastList":{    
       [
-       "broadcastId" : string
-       "title" : string
-       "scheduledTime" : long
-       "remainingStartTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "broadcastStatus" : int
-       "userView" : {
+        "broadcastId" : string,
+          "title" : string,
+          "broadcastStatus" : string,
+          "description" : string,
+          "scheduledTime" : long,
+          "remainingStartTime" : long,
+          "giftType" : string,
+          "prize" : long,
+          "giftDescription" : string,
+          "winnerMessage" : string
+          "questionCount" : int
           "userId" : string
           "name" : string
-        }
       },
       {
-       "broadcastId" : string
-       "title" : string
-       "scheduledTime" : long
-       "remainingStartTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "broadcastStatus" : int
-       "userView" : {
+       "broadcastId" : string,
+          "title" : string,
+          "broadcastStatus" : string,
+          "description" : string,
+          "scheduledTime" : long,
+          "remainingStartTime" : long,
+          "giftType" : string,
+          "prize" : long,
+          "giftDescription" : string,
+          "winnerMessage" : string
+          "questionCount" : int
           "userId" : string
           "name" : string
-        }
       },
      ]
   }
