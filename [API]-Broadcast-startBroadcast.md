@@ -46,6 +46,17 @@
              "name": string
           }
       }
+      "userProfileView" : {
+      "userId" : string
+      "name" : string
+      "profilePath" : string
+      "money" : long
+      "broadcastBeforeStarting": {
+         "broadcastId" : string
+         "scheduledTime" : long
+       }
+      "heartCount" : int
+     }
   }
 }
 ```
