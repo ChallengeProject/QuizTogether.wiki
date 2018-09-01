@@ -23,6 +23,7 @@ USER
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-logout][logout]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-signup][signup]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-updateUserProfile][updateUserProfile]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-User-insertReferralCode][insertReferralCode]]
 
 #+BEGIN_QUOTE
 Broadcast
