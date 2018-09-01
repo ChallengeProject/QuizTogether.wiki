@@ -31,6 +31,7 @@ userId : string
        "scheduledTime" : long
      }
    }
+   "heartCount" : int
 }
 ```
 ### errorCode
