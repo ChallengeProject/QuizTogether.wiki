@@ -50,3 +50,9 @@ Firebase
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-firebase-sendChatMessage][sendChatMessage]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-firebase-sendAdminChatMessage][sendAdminChatMessage]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Firebase-getBroadcastPlayInfo][getBroadcastPlayInfo]]
+
+#+BEGIN_QUOTE
+Follower
+#+END_QUOTE
+
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Follower-insertFollower][insertFollower]]
