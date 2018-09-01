@@ -5,7 +5,6 @@
 `/broadcast/updateBroadcast`
 ### Param
 ```
-"userId": string
 ```
 ### Header
 ```
@@ -28,7 +27,8 @@
          "answerNo": int,
          "questionProp" : string,
          "category": int
-       }
+       },
+       "userId": string
      ]
 }
 
