@@ -36,10 +36,17 @@ userId : string
        "winnerMessage" : string
        "quiestionCount" : int
     },
-    "userInfoView" : {
-       "userId": string
-       "name": string
-    },
+    "userProfileView" : {
+      "userId" : string
+      "name" : string
+      "profilePath" : string
+      "money" : long
+      "broadcastBeforeStarting": {
+         "broadcastId" : string
+         "scheduledTime" : long
+       }
+      "heartCount" : int
+     }
     "question" : string // OPEN_QUESTION이면 값이 있고
     "step" : int        // OPEN_QUESTION이면 값이 있고
     "answerNo" : int    // OPEN_ANSWER이면 값이 있고
