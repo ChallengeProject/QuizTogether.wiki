@@ -40,3 +40,4 @@
 "pushType" : String // BROADCAST_PLAY_INFO(800)
 }
 ```
+
