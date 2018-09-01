@@ -57,3 +57,4 @@ Follower
 
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Follower-insertFollower][insertFollower]]
 - [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Follower-deleteFollower][deleteFollower]]
+- [[https://github.com/ChallengeProject/QuizTogether/wiki/%5BAPI%5D-Follower-getFollowerListByUserId][getFollowerListByUserId]]
