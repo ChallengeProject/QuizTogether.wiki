@@ -5,6 +5,7 @@
 `/broadcast/updateBroadcast`
 ### Param
 ```
+"userId": string
 ```
 ### Header
 ```
