@@ -1,6 +1,6 @@
 ## sendBroadcastPlayInfo
 ### RequestMethod
-`GET`
+`POST`
 ### URL
 `/firebase/sendBroadcastPlayInfo`
 ### Param
