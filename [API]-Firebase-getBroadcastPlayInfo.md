@@ -34,7 +34,7 @@
 ### Description
 개설자가 broadcastPlayInfo 호출
 ```
-"to": "/topics/{broadcastId}/playInfo"
+"to": "/topics/{broadcastId}
 "data": {
 "broadcastStatus": String
 "viewerCount": Long
