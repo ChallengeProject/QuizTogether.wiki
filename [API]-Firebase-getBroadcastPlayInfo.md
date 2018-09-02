@@ -1,10 +1,12 @@
 ## getBroadcastPlayInfo
 ### RequestMethod
-`Post`
+`GET`
 ### URL
 `/firebase/getBroadcastPlayInfo`
 ### Param
 ```
+"broadcastId" : string
+"userId" : string
 ```
 ### Header
 ```
@@ -12,8 +14,6 @@
 ### Request
 ```
 {
-      "broadcastId" : string
-      "userId" : string
 }
 ```
 ### Response
