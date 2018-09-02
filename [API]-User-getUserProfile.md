@@ -22,16 +22,16 @@ userId : string
   "code" : 200
   "message": string
   "data" : {
-   "userId" : string
-  "name" : string
-  "profilePath" : string
-  "money" : long
-  "broadcastBeforeStarting": {
+    "userId" : string
+    "name" : string
+    "profilePath" : string
+    "money" : long
+    "heartCount" : int
+    "broadcastBeforeStarting": {
        "broadcastId" : string
        "scheduledTime" : long
      }
    }
-   "heartCount" : int
 }
 ```
 ### errorCode
