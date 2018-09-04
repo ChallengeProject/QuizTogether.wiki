@@ -1,8 +1,8 @@
-## getBroadcastById
+## getBroadcastInfoById
 ### RequestMethod
 `GET`
 ### URL
-`/broadcast/getBroadcastById`
+`/broadcast/getBroadcastInfoById`
 ### Param
 ```
 broadcastId : string
