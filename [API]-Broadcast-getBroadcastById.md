@@ -22,17 +22,21 @@ broadcastId : string
   "code" : 200
   "message": string
   "data" : {
-      {
-       "broadcastId" : string
-       "title" : string
-       "broadcastStatus" : int
-       "description" : string
-       "scheduledTime" : long
-       "giftType" : int
-       "prize" : long
-       "giftDescription" : string
-       "winnerMessage" : string
-       "quiestionCount" : int
+          "broadcastId" : string,
+          "title" : string,
+          "broadcastStatus" : string,
+          "description" : string,
+          "scheduledTime" : long,
+          "remainingStartTime" : long,
+          "giftType" : string,
+          "prize" : long,
+          "giftDescription" : string,
+          "winnerMessage" : string
+          "questionCount" : int
+          "userInfoView" : {
+             "userId": string
+             "name": string
+           }
   }
 }
 ```
