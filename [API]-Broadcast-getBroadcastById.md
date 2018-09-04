@@ -44,3 +44,6 @@ broadcastId : string
 ```
 
 ```
+
+### description
+개설자가 재입장 할때 방송 정보 조회
